@@ -1,0 +1,72 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  color: #fff;
+  font-weight: 400;
+  overflow-x: hidden;
+  height: 100vh;
+  background: #131212;
+}
+
+.container {
+  max-width: 130rem;
+  margin: 0 auto;
+  padding: 0 3.2rem;
+}
+
+a {
+  text-decoration: none;
+}
+
+li {
+  list-style: none;
+}
+
+.btn {
+  background-color: #ffffff;
+  display: inline-block;
+  padding: 1.2rem 2.1rem;
+  border: none;
+  outline: none;
+  border-radius: 1rem;
+}
+
+.grid {
+  display: grid;
+  align-items: center;
+  gap: 3.2rem;
+}
+
+.grid-columns-1 {
+  grid-template-columns: 1fr 1fr;
+}
+
+.grid-columns-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.hero-content-heading {
+  font-size: 3.2rem;
+  margin-bottom: 1rem;
+  font-weight: 400;
+}
+
+.hero-content-paragrph {
+  font-size: 1.6rem;
+  margin-bottom: 2rem;
+  line-height: 2.8rem;
+  letter-spacing: 1.5;
+  font-weight: 300;
+  text-align: left;
+  color: #ffffff;
+}
